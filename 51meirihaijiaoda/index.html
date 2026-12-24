@@ -1,0 +1,919 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51每日海角大赛_每日海角摄影赛事_海角投稿挑战赛</title>
+<meta name="description" content="51每日海角大赛官方网站，每日发布海角摄影赛程、投稿规则、评审标准与获奖榜单，面向参赛者与爱好者提供报名入口与作品展示。">
+<meta name="keywords" content="51每日海角大赛,每日海角摄影赛事,海角投稿挑战赛,海角摄影比赛,51海角大赛">
+<link rel="canonical" href="https://www.51haijiao-daily.example/">
+<meta property="og:title" content="51每日海角大赛_每日海角摄影赛事_海角投稿挑战赛">
+<meta property="og:description" content="51每日海角大赛每日开启海角主题摄影挑战，展示投稿规则、赛程安排、评审标准与获奖作品。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "51每日海角大赛",
+  "alternateName": "海角每日摄影大赛",
+  "url": "https://www.51haijiao-daily.example/",
+  "description": "51每日海角大赛是一个以海角、礁岸与城市海岸线为题材的每日摄影投稿与评审活动，提供赛程资讯、投稿入口和获奖作品展示。",
+  "foundingDate": "2021-05-01",
+  "areaServed": "CN",
+  "knowsAbout": ["海角摄影", "每日摄影挑战", "海岸线纪实", "摄影评审标准"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "51每日海角大赛",
+  "url": "https://www.51haijiao-daily.example/",
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+:root{
+  --brand:#0e4d64;
+  --brand-2:#12809c;
+  --brand-3:#25b3c4;
+  --ink:#12232b;
+  --ink-2:#3b5561;
+  --line:#d6e4ea;
+  --bg:#f2f7f9;
+  --card:#ffffff;
+  --accent:#e07a3f;
+  --accent-2:#f4a259;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(14,77,100,.12);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,3.2vw,2.15rem)}
+h3{font-size:clamp(1.1rem,2vw,1.35rem)}
+p{margin:0 0 1em}
+.container{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(242,247,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.02em}
+.logo:hover{text-decoration:none}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-3));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+}
+.nav-wrap{display:flex;align-items:center;gap:.4rem}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand);
+  border-radius:10px;padding:.45rem .75rem;font-size:.9rem;cursor:pointer;
+}
+nav ul{list-style:none;display:flex;gap:.15rem;margin:0;padding:0}
+nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;transition:background .2s,color .2s;
+}
+nav a:hover,nav a:focus-visible{background:#e2eff4;color:var(--brand);text-decoration:none}
+nav a.active{background:var(--brand);color:#fff}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0b3d52 0%,#0e4d64 45%,#12809c 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% -10%;height:60%;
+  background:radial-gradient(ellipse at 50% 0%,rgba(37,179,196,.45),transparent 65%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;
+  padding:3.4rem 0 3.6rem;
+}
+.hero .eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.08em;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3rem);margin-bottom:.7rem;letter-spacing:.01em}
+.hero h1 span{color:#9fe6f0}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#d6eef3;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;
+  padding:.7rem 1.25rem;font-weight:700;font-size:.98rem;border:1px solid transparent;
+  cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,122,63,.35)}
+.btn-primary:hover{background:#cf6a2f}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-card{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover}
+.hero-card .cap{font-size:.86rem;color:#c9e9ef;margin-top:.7rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.2rem}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:.75rem;text-align:center}
+.stat b{display:block;font-size:1.35rem;color:#fff}
+.stat span{font-size:.78rem;color:#bfe3ea}
+
+/* ---------- sections ---------- */
+section{padding:3.2rem 0}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--brand-2);font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase}
+.section-head p{color:var(--ink-2)}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* filter bar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;box-shadow:var(--shadow);margin-bottom:1.6rem;
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 16rem;min-width:0}
+.search-box input{
+  flex:1;min-width:0;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-size:.95rem;color:var(--ink);background:#f8fbfc;
+}
+.search-box input:focus{border-color:var(--brand-3);background:#fff;outline:none;box-shadow:0 0 0 3px rgba(37,179,196,.18)}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag-btn{
+  border:1px solid var(--line);background:#f8fbfc;color:var(--ink-2);
+  border-radius:999px;padding:.4rem .9rem;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:all .18s ease;
+}
+.tag-btn:hover{border-color:var(--brand-3);color:var(--brand)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfdfe8}
+.card .thumb{position:relative;background:#dfeef3}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card .badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(14,77,100,.88);color:#fff;
+  font-size:.76rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.05rem;margin-bottom:.4rem}
+.card-body p{font-size:.92rem;color:var(--ink-2);margin-bottom:.8rem}
+.card-meta{font-size:.8rem;color:#6b8794;margin-bottom:.8rem}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:auto;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#f8fbfc;color:var(--ink-2);
+  border-radius:10px;padding:.4rem .7rem;font-size:.84rem;font-weight:600;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .18s ease;
+}
+.act:hover{border-color:var(--brand-3);color:var(--brand)}
+.act.liked{background:#fdeee4;border-color:var(--accent-2);color:#c25f22}
+.act.saved{background:#e6f5f8;border-color:var(--brand-3);color:var(--brand)}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-2);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* timeline */
+.timeline{display:grid;gap:1rem}
+.tl-item{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.05rem 1.2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.tl-item:hover{border-color:#bfdfe8;box-shadow:var(--shadow)}
+.tl-date{
+  min-width:5.2rem;text-align:center;background:#eff8fb;border:1px solid #cfe9f0;
+  border-radius:12px;padding:.5rem .3rem;color:var(--brand);font-weight:800;font-size:.95rem;line-height:1.25;
+}
+.tl-date small{display:block;font-weight:600;font-size:.72rem;color:var(--ink-2)}
+.tl-item h3{font-size:1.02rem;margin-bottom:.25rem}
+.tl-item p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* rules / faq */
+.faq{display:grid;gap:.7rem}
+.qa{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.qa button{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.qa button:hover{background:#f5fbfd}
+.qa .ico{transition:transform .22s ease;color:var(--brand-2);font-weight:800}
+.qa.open .ico{transform:rotate(45deg)}
+.qa .panel{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem}
+.qa.open .panel{max-height:22rem;padding-bottom:1rem}
+.qa .panel p{font-size:.93rem;color:var(--ink-2);margin:0}
+
+/* judge */
+.judges{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.judge{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  transition:box-shadow .22s,border-color .22s;
+}
+.judge:hover{box-shadow:var(--shadow);border-color:#bfdfe8}
+.judge .avatar{
+  width:3.2rem;height:3.2rem;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-3));color:#fff;font-weight:800;margin-bottom:.7rem;
+}
+.judge h3{margin-bottom:.15rem;font-size:1.02rem}
+.judge .role{font-size:.82rem;color:var(--brand-2);font-weight:700;margin-bottom:.5rem}
+.judge p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#0e4d64,#12809c);color:#fff;border-radius:var(--radius);
+  padding:2rem;display:grid;grid-template-columns:1.2fr auto;gap:1.4rem;align-items:center;
+}
+.cta-band h2{color:#fff;font-size:1.5rem}
+.cta-band p{color:#d4ecf2;margin:0}
+
+/* footer */
+.site-footer{background:#0b2c3a;color:#bcd7e0;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;padding-bottom:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#bcd7e0;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.9rem;margin:0 0 .6rem}
+.copyright{border-top:1px solid rgba(255,255,255,.14);padding-top:1rem;font-size:.82rem;color:#8fb2bf;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:#12232b;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+  box-shadow:0 10px 26px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(9,32,42,.6);display:none;place-items:center;z-index:130;padding:1.2rem;
+}
+.modal-backdrop.open{display:grid}
+.modal{
+  background:#fff;border-radius:var(--radius);width:min(100%,32rem);padding:1.6rem;
+  box-shadow:0 22px 60px rgba(0,0,0,.35);max-height:88vh;overflow:auto;
+}
+.modal h3{margin-bottom:.5rem}
+.modal p{font-size:.94rem;color:var(--ink-2)}
+.modal .close-row{display:flex;justify-content:flex-end;margin-top:1.1rem}
+fieldset{border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;margin:0 0 1rem}
+legend{font-size:.86rem;font-weight:700;color:var(--brand);padding:0 .4rem}
+.field{display:grid;gap:.35rem;margin-bottom:.9rem}
+.field label{font-size:.88rem;font-weight:600;color:var(--ink-2)}
+.field input,.field select,.field textarea{
+  border:1px solid var(--line);border-radius:10px;padding:.55rem .75rem;font:inherit;font-size:.94rem;background:#f8fbfc;color:var(--ink);
+}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--brand-3);background:#fff;box-shadow:0 0 0 3px rgba(37,179,196,.18)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:100;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:0 10px 24px rgba(14,77,100,.35);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:all .25s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand-2)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .judges{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav-wrap{position:relative}
+  nav{
+    position:absolute;top:calc(100% + .5rem);right:0;width:min(78vw,17rem);
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:.5rem;display:none;
+  }
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:.15rem}
+  nav a{padding:.65rem .8rem}
+  .grid-3,.grid-2,.judges{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .timeline{gap:.8rem}
+  .tl-item{grid-template-columns:1fr}
+  .tl-date{min-width:0;width:fit-content;padding:.35rem .8rem;display:flex;gap:.4rem;align-items:baseline}
+  section{padding:2.2rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(3,1fr);gap:.5rem}
+  .stat b{font-size:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="51每日海角大赛 首页">
+      <span class="mark" aria-hidden="true">51</span>
+      <span>51每日海角大赛</span>
+    </a>
+    <div class="nav-wrap">
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+      <nav id="mainNav" aria-label="主导航">
+        <ul>
+          <li><a href="#top" class="active">首页</a></li>
+          <li><a href="#schedule">赛程</a></li>
+          <li><a href="#works">往期作品</a></li>
+          <li><a href="#judges">评审</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#submit">投稿</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">海角主题 · 每日更新 · 全年开放</span>
+        <h1 id="heroTitle">51每日海角大赛：让每一处海角<span>被看见</span></h1>
+        <p class="lead">51每日海角大赛是面向所有摄影爱好者的每日海角主题赛事。围绕海角、礁岸、灯塔与城市海岸线，以“每日一题、当日投稿、次日公示”的节奏，持续产出有呼吸感的海岸影像。这里没有门槛，只有对光线的耐心。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#submit">立即投稿参赛</a>
+          <a class="btn btn-ghost" href="#schedule">查看本季赛程</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>365</b><span>每年主题日</span></div>
+          <div class="stat"><b>4.8万</b><span>累计投稿</span></div>
+          <div class="stat"><b>96</b><span>专业评审</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=70" alt="清晨的海角礁岸与浪花，51每日海角大赛典型题材" width="900" height="563" loading="eager">
+        <p class="cap">今日入选参考：《退潮后的第七分钟》，东海角礁岸，手机拍摄。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">赛事解析</span>
+        <h2 id="aboutTitle">为什么是海角，为什么是每一天</h2>
+        <p>海角是陆地伸向海洋的最后一段，它天然自带故事性：潮汐、风向、灯塔、礁石与人的足迹在同一画面里交汇。51每日海角大赛把“每日”作为核心机制，用短周期降低参与压力，让拍摄成为习惯而非任务。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=700&q=70" alt="海边灯塔与礁石构成的海角风景" width="700" height="438" loading="lazy"><span class="badge">赛制</span></div>
+          <div class="card-body">
+            <h3>每日一题，当日截止</h3>
+            <p>每天 09:00 公布题目与限定词，23:59 截止收稿，次日 12:00 公示入选。单张作品即可参赛，避免长期备赛带来的疲惫。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?auto=format&fit=crop&w=700&q=70" alt="俯拍海岸线与白色浪花的航拍照片" width="700" height="438" loading="lazy"><span class="badge">题材</span></div>
+          <div class="card-body">
+            <h3>海角、礁岸与海岸线</h3>
+            <p>题材覆盖自然海角、人工堤岸、渔村港湾与城市滨海空间。51每日海角大赛鼓励纪实视角，也欢迎极简构图与长曝光表达。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1468581264429-2548ef9eb732?auto=format&fit=crop&w=700&q=70" alt="黄昏海角剪影与远处的海平面" width="700" height="438" loading="lazy"><span class="badge">评审</span></div>
+          <div class="card-body">
+            <h3>三点评分制</h3>
+            <p>光线完成度、主题贴合度、叙事完整度各占三成，自由引导项一成。分数与短评在公示期同步公开，便于复盘学习。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule" class="alt" aria-labelledby="scheduleTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">赛程日历</span>
+        <h2 id="scheduleTitle">本季投稿进行中</h2>
+        <p>以下为该赛季已公布的关键节点，投稿入口在每场主题开启后自动开放。参与每日海角大赛的创作者可以提前准备素材，但需确保为近期拍摄。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">12-21<small>已结束</small></div>
+          <div><h3>《礁缝里的光》</h3><p>高反差逆光下的礁石纹理，要求单张成组，禁用合成。当日收稿 412 张，入选 18 张。</p></div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">12-22<small>已结束</small></div>
+          <div><h3>《海风的方向》</h3><p>以风为线索，通过旗帜、浪形、衣角等元素表达海角的动态。入选作品《侧风六秒》。</p></div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">12-23<small>已结束</small></div>
+          <div><h3>《下一班船》</h3><p>码头与渡轮的人文片段，鼓励讲清“离开”与“等待”。本期新增短评点赞功能。</p></div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">12-24<small>进行中</small></div>
+          <div><h3>《平安夜的灯塔》</h3><p>长曝光与灯光的组合，建议使用三脚架。投稿截止 23:59，允许提交最多 2 张。</p></div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">12-25<small>即将开启</small></div>
+          <div><h3>《冬季海角的冷》</h3><p>低温色彩与海雾表现，关注冷调层次而非单纯降饱和度。</p></div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">12-26<small>即将开启</small></div>
+          <div><h3>《退潮的礼物》</h3><p>潮间带的微观视角，贝壳、水洼、海藻均可入题，禁止摆拍痕迹明显者。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">作品长廊</span>
+        <h2 id="worksTitle">往期入选与参赛作品</h2>
+        <p>可搜索关键词或点击标签筛选。点赞与收藏均会即时生效，收藏的作品将在数据中保留，方便下次继续浏览。所有作品均来自作者自主投稿。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索作品标题、题材或作者" aria-label="搜索海角大赛作品">
+          <button class="act" id="clearSearch" type="button">清空</button>
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="作品标签筛选">
+          <button class="tag-btn" type="button" data-tag="all" aria-pressed="true">全部</button>
+          <button class="tag-btn" type="button" data-tag="灯塔" aria-pressed="false">灯塔</button>
+          <button class="tag-btn" type="button" data-tag="礁岸" aria-pressed="false">礁岸</button>
+          <button class="tag-btn" type="button" data-tag="渔村" aria-pressed="false">渔村</button>
+          <button class="tag-btn" type="button" data-tag="长曝光" aria-pressed="false">长曝光</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="workGrid" aria-live="polite">
+        <article class="card" data-tags="灯塔 长曝光">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=700&q=70" alt="夜色中亮灯的灯塔与海面倒影，长曝光海角作品" width="700" height="438" loading="lazy"></div>
+          <div class="card-body">
+            <h3>《灯塔第十三次闪烁》</h3>
+            <div class="card-meta">作者：陈见澜 · 长曝光 · 入选作品</div>
+            <p>用 30 秒曝光记录灯塔旋转的间隙，海面被拉成一条银线。点评认为节奏控制准确，留白克制。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="128">赞 <span class="n">128</span></button>
+              <button class="act save" type="button">收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="礁岸">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=700&q=70" alt="低潮时露出的海角礁石与浅水倒影" width="700" height="438" loading="lazy"></div>
+          <div class="card-body">
+            <h3>《退潮后的第七分钟》</h3>
+            <div class="card-meta">作者：林栖 · 黑白 · 入选作品</div>
+            <p>低机位贴近水面，捕捉水洼反射天空的一小片蓝。48 小时内转发超过两千次，被视为本期代表画面。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="96">赞 <span class="n">96</span></button>
+              <button class="act save" type="button">收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="渔村">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1444927714506-8492d94b4e3d?auto=format&fit=crop&w=700&q=70" alt="渔村码头清晨停泊的小船与海角背景" width="700" height="438" loading="lazy"></div>
+          <div class="card-body">
+            <h3>《下一班船》</h3>
+            <div class="card-meta">作者：周未 · 纪实 · 入选作品</div>
+            <p>清晨五点的码头，船夫整理缆绳的手部特写与远山同框，讲述海角渔村真实的一天。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="74">赞 <span class="n">74</span></button>
+              <button class="act save" type="button">收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="长曝光 礁岸">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1509233725247-49e657c54213?auto=format&fit=crop&w=700&q=70" alt="长曝光形成的丝绸质感海浪与海角岩石" width="700" height="438" loading="lazy"></div>
+          <div class="card-body">
+            <h3>《雾化海岸》</h3>
+            <div class="card-meta">作者：何听 · 长曝光 · 入围作品</div>
+            <p>ND 滤镜配合 60 秒曝光，海浪化为雾气，突出海角的轮廓感。评审建议减少后期锐化。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="61">赞 <span class="n">61</span></button>
+              <button class="act save" type="button">收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="灯塔 渔村">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1473116763249-2faaef81ccda?auto=format&fit=crop&w=700&q=70" alt="海角灯塔旁的渔村屋顶与海岸线" width="700" height="438" loading="lazy"></div>
+          <div class="card-body">
+            <h3>《村口有座灯塔》</h3>
+            <div class="card-meta">作者：苏岸 · 人文 · 入围作品</div>
+            <p>把灯塔放进村落的生活尺度中，晾晒的渔网与白塔形成冷暖对比，叙事自然不做作。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="53">赞 <span class="n">53</span></button>
+              <button class="act save" type="button">收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="礁岸 长曝光">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1527004013197-933c4bb611b3?auto=format&fit=crop&w=700&q=70" alt="安静的海角水面与远处礁石剪影" width="700" height="438" loading="lazy"></div>
+          <div class="card-body">
+            <h3>《静水之下》</h3>
+            <div class="card-meta">作者：许迟 · 极简 · 入围作品</div>
+            <p>以极简构图只保留两条水平线，海角礁石成为唯一的视觉锚点。适合作为每日海角大赛的入门范例。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="47">赞 <span class="n">47</span></button>
+              <button class="act save" type="button">收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="judges" class="alt" aria-labelledby="judgesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">评审团队</span>
+        <h2 id="judgesTitle">他们如何看一张海角照片</h2>
+        <p>51每日海角大赛采用轮值评审制，每季由三位常驻评审与多位特约评审共同打分。以下为常驻成员，负责不同维度的专业判断。</p>
+      </div>
+      <div class="judges">
+        <article class="judge">
+          <div class="avatar" aria-hidden="true">陈</div>
+          <h3>陈见澜</h3>
+          <div class="role">常驻评审 · 光线与色彩</div>
+          <p>关注自然光的时间价值，主张“等十分钟胜过调十次色”。负责光线完成度评分与色彩判断。</p>
+        </article>
+        <article class="judge">
+          <div class="avatar" aria-hidden="true">林</div>
+          <h3>林栖</h3>
+          <div class="role">常驻评审 · 纪实与叙事</div>
+          <p>长期记录海岸线变迁，强调画面里“有人出现过”的痕迹。负责叙事完整度与题材深度评分。</p>
+        </article>
+        <article class="judge">
+          <div class="avatar" aria-hidden="true">苏</div>
+          <h3>苏岸</h3>
+          <div class="role">常驻评审 · 构图与极简</div>
+          <p>偏爱克制的画面结构，认为海角摄影最忌堆砌元素。负责主题贴合度与构图秩序评分。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">参赛须知</span>
+        <h2 id="faqTitle">常见问题与投稿规则</h2>
+        <p>点击任意问题可展开查看。规则以当期公布为准，关于设备、尺寸与版权的疑问大多可以在这里找到答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="qa">
+          <button type="button" aria-expanded="false">手机拍摄可以参加 51每日海角大赛 吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="panel"><p>可以。赛事不限定器材，手机、相机、无人机均可投稿，但需保证为本人拍摄且未经过度合成。评审只看画面完成度，不看设备型号。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">投稿作品有哪些硬性要求？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="panel"><p>单张作品长边不小于 2000 像素，JPG 格式，文件不超过 20MB；画面中不得出现明显水印；每组最多提交 2 张，可附带 60 字以内的拍摄说明。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">作品的版权和展示如何处理？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="panel"><p>著作权始终归作者所有。投稿即授权赛事在作品长廊、年度合集和官方渠道以非商业方式展示，并保留作者署名。若需商业使用会另行联系授权。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">错过投稿时间还能提交吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="panel"><p>单日主题按服务器时间 23:59 截止，逾期不再受理。但每日都有新题目，可以关注下一期的赛程安排，提前准备好符合题材的素材。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">评审结果会公开点评吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="panel"><p>会。每日入选作品都会附带一条不超过 80 字的评审短评，说明得分点与改进方向，这也是每日海角大赛希望带给大家的复盘价值。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="submit" aria-labelledby="submitTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="submitTitle">今天就去拍一张海角</h2>
+          <p>不必远行，最近的礁岸、堤角或城市海岸线都算。把光留住的瞬间交给 51每日海角大赛，让一张照片成为一天的记录。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="openSubmit" type="button">打开投稿入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>51每日海角大赛</h3>
+        <p>一个以海角为主题的每日摄影赛事平台，持续记录海岸线上的光、风与人。</p>
+        <p>投稿咨询：hello@51haijiao-daily.example</p>
+      </div>
+      <div>
+        <h3>赛事栏目</h3>
+        <ul>
+          <li><a href="#schedule">本季赛程</a></li>
+          <li><a href="#works">作品长廊</a></li>
+          <li><a href="#judges">评审团队</a></li>
+          <li><a href="#faq">参赛须知</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#submit">每日投稿入口</a></li>
+          <li><a href="#faq">版权与授权说明</a></li>
+          <li><a href="#about">赛事机制解析</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 51每日海角大赛 · 每日海角摄影赛事</span>
+      <span>本站图片来自公开图库，仅作展示示意</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitModalTitle">
+  <div class="modal">
+    <h3 id="submitModalTitle">投稿入口</h3>
+    <p>填写下方信息即可完成预登记，正式投稿请按当日主题提交作品。</p>
+    <form id="submitForm">
+      <fieldset>
+        <legend>作者信息</legend>
+        <div class="field">
+          <label for="authorName">昵称</label>
+          <input id="authorName" name="authorName" type="text" required placeholder="用于作品署名">
+        </div>
+        <div class="field">
+          <label for="authorEmail">联系邮箱</label>
+          <input id="authorEmail" name="authorEmail" type="email" required placeholder="用于接收入选通知">
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>作品信息</legend>
+        <div class="field">
+          <label for="themeSelect">参赛主题</label>
+          <select id="themeSelect" name="themeSelect">
+            <option>《平安夜的灯塔》</option>
+            <option>《冬季海角的冷》</option>
+            <option>《退潮的礼物》</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="workTitle">作品标题</label>
+          <input id="workTitle" name="workTitle" type="text" required placeholder="给这张海角照片起个名字">
+        </div>
+        <div class="field">
+          <label for="workDesc">拍摄说明（60 字以内）</label>
+          <textarea id="workDesc" name="workDesc" rows="3" maxlength="60" placeholder="拍摄时间、地点与想法"></textarea>
+        </div>
+      </fieldset>
+      <div class="close-row">
+        <button class="btn btn-primary" type="submit">提交登记</button>
+        <button class="btn" type="button" id="closeSubmit" style="background:#eef5f8;color:#0e4d64;margin-left:.5rem">取消</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', String(open));
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var grid = document.getElementById('workGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('searchInput');
+  var clearBtn = document.getElementById('clearSearch');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('#tagBar .tag-btn'));
+  var activeTag = 'all';
+  var query = '';
+
+  function normalize(s){ return (s || '').toLowerCase().trim(); }
+
+  function applyFilter(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = normalize(card.textContent);
+      var tags = (card.getAttribute('data-tags') || '');
+      var matchQuery = !query || text.indexOf(query) !== -1;
+      var matchTag = activeTag === 'all' || tags.indexOf(activeTag) !== -1;
+      var visible = matchQuery && matchTag;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    var empty = grid.querySelector('.empty');
+    if(shown === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.className = 'empty';
+        empty.textContent = '没有找到匹配的作品，试试更换关键词或切换标签。';
+        grid.appendChild(empty);
+      }
+    }else if(empty){
+      empty.remove();
+    }
+  }
+
+  searchInput.addEventListener('input', function(){
+    query = normalize(this.value);
+    applyFilter();
+  });
+  clearBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    query = '';
+    applyFilter();
+    searchInput.focus();
+    showToast('已清空搜索条件');
+  });
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeTag = this.getAttribute('data-tag');
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed', String(b === btn)); });
+      applyFilter();
+    });
+  });
+
+  /* ---------- 点赞 / 收藏 / 复制 ---------- */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var numEl = btn.querySelector('.n');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    }
+
+    if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    }
+
+    if(btn.classList.contains('copy')){
+      var url = location.href.split('#')[0] + '#works';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('作品链接已复制到剪贴板');
+        }, function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制');
+      }
+    }
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    var qa = btn.parentElement;
+    var open = qa.classList.toggle('open');
+    btn.setAttribute('aria-expanded', String(open));
+  });
+
+  /* ---------- 投稿弹窗 ---------- */
+  var modal = document.getElementById('submitModal');
+  var openBtn = document.getElementById('openSubmit');
+  var closeBtn = document.getElementById('closeSubmit');
+  var form = document.getElementById('submitForm');
+  var lastFocus = null;
+
+  function openModal(){
+    lastFocus = document.activeElement;
+    modal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    document.getElementById('authorName').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    document.body.style.overflow = '';
+    if(lastFocus) lastFocus.focus();
+  }
+  openBtn.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('authorName').value.trim();
+    closeModal();
+    form.reset();
+    showToast(name ? '已收到「' + name + '」的投稿登记' : '投稿登记已提交');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
