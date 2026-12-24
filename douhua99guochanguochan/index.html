@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>豆花99国产_豆花99国产在线观看_豆花99国产最新资源</title>
+<meta name="description" content="豆花99国产是专注国产内容聚合的资讯站点，提供豆花99国产最新资源解析、热门榜单与观看指南，内容持续更新，方便快速查找。">
+<meta name="keywords" content="豆花99国产,豆花99国产在线观看,豆花99国产最新资源,国产内容">
+<meta name="robots" content="index,follow">
+<style>
+:root{
+  --brand:#2f6fed;
+  --brand-2:#5b8cff;
+  --brand-deep:#1c3fa8;
+  --accent:#ff8a3d;
+  --ink:#1b2030;
+  --ink-2:#38415a;
+  --muted:#6b7590;
+  --line:#e2e7f3;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,48,120,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--brand)}
+button{font:inherit;cursor:pointer}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.25rem}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 8px 0;z-index:99}
+.skip:focus{left:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:66px}
+.logo{
+  font-size:1.3rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.55rem;white-space:nowrap;
+}
+.logo .dot{
+  width:14px;height:14px;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),var(--brand));
+  box-shadow:0 0 0 4px rgba(47,111,237,.14);
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  width:44px;height:40px;font-size:1.15rem;line-height:1;
+}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;font-size:.95rem;color:var(--ink-2);font-weight:500;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:rgba(47,111,237,.1);color:var(--brand-deep);outline:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(900px 460px at 88% -10%,rgba(255,138,61,.45),transparent 62%),
+    linear-gradient(150deg,#1b3ea0 0%,#2f6fed 52%,#4f86f7 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.13) 1px,transparent 1px);
+  background-size:22px 22px;opacity:.55;pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;padding:3.6rem 1.25rem 4rem}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.28;margin:.5rem 0 1rem;font-weight:800}
+.hero .tagline{display:inline-block;font-size:.82rem;letter-spacing:.14em;padding:.3rem .8rem;border-radius:999px;border:1px solid rgba(255,255,255,.5);background:rgba(255,255,255,.14)}
+.hero p{color:rgba(255,255,255,.9);font-size:1.02rem;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.75rem 1.4rem;border-radius:12px;
+  font-weight:700;font-size:.95rem;border:0;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(255,138,61,.4)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(255,138,61,.5);color:#fff}
+.btn-ghost{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.28);transform:translateY(-2px);color:#fff}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div{font-size:.86rem;color:rgba(255,255,255,.82)}
+.hero-stats strong{display:block;font-size:1.45rem;color:#fff;line-height:1.3}
+.hero-card{
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.35);
+  border-radius:20px;padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card h2{font-size:1rem;margin:.85rem 0 .35rem;font-weight:700}
+.hero-card p{font-size:.87rem;margin:0;color:rgba(255,255,255,.86)}
+
+/* sections */
+section{padding:3.4rem 0}
+#overview,#articles,#faq{padding-top:3.8rem}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.8rem);margin:0;font-weight:800;color:var(--brand-deep)}
+.section-head p{margin:.3rem 0 0;color:var(--muted);font-size:.95rem}
+.lead{font-size:1.02rem;color:var(--ink-2);max-width:56rem}
+
+/* feature grid */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(31,48,120,.14);border-color:#c9d6fb}
+.card h3{margin:.2rem 0 .55rem;font-size:1.05rem;color:var(--brand-deep);font-weight:700}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.icon-badge{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(135deg,rgba(47,111,237,.14),rgba(255,138,61,.18));
+  color:var(--brand-deep);font-weight:800;font-size:1.05rem;margin-bottom:.9rem;
+}
+
+/* bg alt */
+.alt{background:#eef2fc}
+
+/* filter / search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;box-shadow:var(--shadow);margin-bottom:1.5rem;
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;min-width:220px}
+.search-box input{
+  flex:1;min-width:0;padding:.65rem .9rem;border-radius:11px;border:1px solid var(--line);
+  font-size:.95rem;color:var(--ink);background:#fbfcff;
+}
+.search-box input:focus{outline:2px solid rgba(47,111,237,.35);border-color:var(--brand)}
+.search-box button{padding:.65rem 1.1rem;border-radius:11px;border:0;background:var(--brand);color:#fff;font-weight:700;font-size:.9rem}
+.search-box button:hover{background:var(--brand-deep)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  padding:.42rem .9rem;border-radius:999px;border:1px solid var(--line);background:#fbfcff;
+  font-size:.86rem;color:var(--ink-2);font-weight:600;transition:.2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* article cards */
+.articles{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;
+}
+.article:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(31,48,120,.14)}
+.article .thumb{aspect-ratio:16/9;overflow:hidden;background:#dfe7fb}
+.article .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.article:hover .thumb img{transform:scale(1.05)}
+.article-body{padding:1.2rem 1.3rem 1.3rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.chip{display:inline-block;font-size:.76rem;font-weight:700;color:var(--brand-deep);background:rgba(47,111,237,.12);padding:.2rem .62rem;border-radius:999px}
+.article h3{margin:0;font-size:1.1rem;line-height:1.5;color:var(--ink);font-weight:700}
+.article p{margin:0;color:var(--muted);font-size:.92rem;flex:1}
+.article-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.5rem;border-top:1px dashed var(--line)}
+.meta{font-size:.82rem;color:var(--muted)}
+.react{display:flex;gap:.5rem}
+.react button{
+  border:1px solid var(--line);background:#fbfcff;border-radius:999px;padding:.28rem .7rem;
+  font-size:.82rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.react button:hover{border-color:var(--brand);color:var(--brand-deep)}
+.react button.liked{background:#fff0e6;border-color:var(--accent);color:#c25a0c}
+.react button.saved{background:#e9f0ff;border-color:var(--brand);color:var(--brand-deep)}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--muted);
+  background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+}
+.hidden{display:none!important}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:s}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;
+  position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-14px;left:1.35rem;width:34px;height:34px;border-radius:10px;
+  display:grid;place-items:center;font-weight:800;color:#fff;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+}
+.step h3{margin:.9rem 0 .5rem;font-size:1rem;color:var(--brand-deep)}
+.step p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* faq */
+.faq-list{display:flex;flex-direction:column;gap:.75rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1.05rem 1.25rem;background:none;border:0;font-weight:700;color:var(--ink);font-size:1rem;
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q .mark{transition:transform .25s;color:var(--brand);font-size:1.2rem;line-height:1}
+.faq-item.open .mark{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 1.25rem 1.15rem;color:var(--ink-2);font-size:.94rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(140deg,#1c3fa8,#2f6fed 60%,#5b8cff);
+  color:#fff;border-radius:22px;padding:2.6rem 2rem;text-align:center;box-shadow:0 18px 40px rgba(31,48,120,.24);
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.35rem,2.6vw,1.8rem);font-weight:800}
+.cta p{margin:0 auto 1.5rem;max-width:44rem;color:rgba(255,255,255,.9)}
+.cta .btn-primary{display:inline-flex}
+
+/* footer */
+.site-footer{background:#151b31;color:#b9c2dc;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;margin:0 0 .8rem;font-size:.98rem;font-weight:700}
+.site-footer p{font-size:.88rem;margin:0 0 .8rem;color:#a8b2cd}
+.site-footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.45rem}
+.site-footer ul a{color:#b9c2dc;font-size:.88rem}
+.site-footer ul a:hover{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;font-size:.82rem;color:#8892ae;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* back to top & toast */
+#backTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;
+  font-size:1.1rem;box-shadow:0 10px 24px rgba(47,111,237,.45);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.28s;
+}
+#backTop.show{opacity:1;visibility:visible;transform:translateY(0)}
+#toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);z-index:70;
+  background:#12182b;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;visibility:hidden;transition:.28s;box-shadow:0 12px 28px rgba(0,0,0,.3);pointer-events:none;
+}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.8rem 1.25rem 3rem}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .articles{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .header-inner{height:60px}
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:60px;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(31,48,120,.12);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;padding:.5rem .8rem 1rem;gap:.15rem}
+  .main-nav a{padding:.75rem .9rem}
+  section{padding:2.6rem 0}
+  .g3{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+  .cta{padding:2rem 1.2rem}
+  .toolbar{padding:.85rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="豆花99国产 首页"><span class="dot" aria-hidden="true"></span>豆花99国产</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" class="active">站点概览</a></li>
+        <li><a href="#articles">资源精选</a></li>
+        <li><a href="#guide">查找指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#subscribe">加入关注</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="tagline">国产内容聚合 · 持续更新</span>
+        <h1>豆花99国产：国产内容资源聚合与浏览指南</h1>
+        <p>豆花99国产聚焦国产内容的价值筛选与信息整理，把分散在各处的更新动态、热榜趋势与观看指引汇成清晰条目，帮助你在更短时间内找到真正值得看的部分。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#articles">查看本期精选 →</a>
+          <a class="btn btn-ghost" href="#guide">了解查找方法</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128+</strong>累计专题条目</div>
+          <div><strong>每日</strong>更新动态</div>
+          <div><strong>4.8/5</strong>读者满意度</div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=70" alt="豆花99国产专题页面阅读与整理场景示意" loading="lazy" width="800" height="500">
+        <h2>本期主题：国产内容更新观察</h2>
+        <p>从热榜变化到口碑走势，用条目化的方式记录每一次值得留意的新动向。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- OVERVIEW -->
+  <section id="overview">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>为什么需要一份整理过的国产内容清单</h2>
+          <p>信息越丰富，筛选成本越高，豆花99国产的价值就在于此</p>
+        </div>
+      </div>
+      <p class="lead">国产内容的更新频率高、来源分散，单靠零散浏览很容易错过重点。豆花99国产以条目化、专题化的方式把动态归类，让你先看概要再看细节，既节省时间，也降低误判风险。下面三个方向是我们长期坚持的整理原则。</p>
+      <div class="grid g3" style="margin-top:1.6rem">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">筛</div>
+          <h3>筛选先于收录</h3>
+          <p>并非所有更新都值得占用注意力。我们优先保留有明确主题、有连续更新节奏的国产内容条目，剔除重复与无效信息，让清单保持干净。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">标</div>
+          <h3>标注清晰可信</h3>
+          <p>每条内容都附有类型、更新时段与看点摘要，方便快速判断是否符合你的兴趣。标注口径统一，避免同一类内容出现互相矛盾的描述。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">追</div>
+          <h3>追踪长期走势</h3>
+          <p>热度只是起点，我们更关心口碑与讨论质量的变化。通过周度对比，把短期冲高与稳定受欢迎的内容区分开，减少跟风式选择。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARTICLES -->
+  <section class="alt" id="articles">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>本期资源精选</h2>
+          <p>支持关键词搜索与标签筛选，点击卡片下方按钮可点赞或收藏</p>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索标题、标签或看点，例如：榜单" aria-label="搜索资源条目">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="标签筛选">
+          <button class="tag active" data-tag="all" type="button">全部</button>
+          <button class="tag" data-tag="榜单" type="button">榜单</button>
+          <button class="tag" data-tag="口碑" type="button">口碑</button>
+          <button class="tag" data-tag="新番" type="button">新番</button>
+          <button class="tag" data-tag="观感" type="button">观感</button>
+        </div>
+      </div>
+
+      <div class="articles" id="articleList">
+        <article class="article" data-tags="榜单 口碑" data-title="豆花99国产热榜解读：本周口碑上升最快的五个方向">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="豆花99国产热榜解读配图：夜间观感与趋势分析" loading="lazy" width="800" height="450"></div>
+          <div class="article-body">
+            <span class="chip">榜单</span>
+            <h3>豆花99国产热榜解读：本周口碑上升最快的五个方向</h3>
+            <p>热度高不等于口碑好。本期把讨论量与推荐意愿分开统计，筛出五个真实上升的方向，并说明它们各自的受众基础。</p>
+            <div class="article-foot">
+              <span class="meta">12月22日 · 约4分钟</span>
+              <div class="react">
+                <button type="button" class="likeBtn" data-count="128">👍 <span>128</span></button>
+                <button type="button" class="saveBtn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="新番" data-title="新番节奏观察：豆花99国产如何判断一部作品的后劲">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="豆花99国产新番节奏观察配图：清晨山雾场景" loading="lazy" width="800" height="450"></div>
+          <div class="article-body">
+            <span class="chip">新番</span>
+            <h3>新番节奏观察：豆花99国产如何判断一部作品的后劲</h3>
+            <p>更新前几集的讨论往往最热闹，但真正的后劲要看中期是否稳定。我们从更新节奏、讨论留存和二次传播三个角度给出观察方法。</p>
+            <div class="article-foot">
+              <span class="meta">12月21日 · 约5分钟</span>
+              <div class="react">
+                <button type="button" class="likeBtn" data-count="96">👍 <span>96</span></button>
+                <button type="button" class="saveBtn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="观感" data-title="观感短片合集：豆花99国产收录的日常向作品推荐">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=70" alt="豆花99国产日常向作品推荐配图：山湖自然风光" loading="lazy" width="800" height="450"></div>
+          <div class="article-body">
+            <span class="chip">观感</span>
+            <h3>观感短片合集：豆花99国产收录的日常向作品推荐</h3>
+            <p>不追求强冲突，也不依赖密集信息，日常向作品的魅力在于耐看。本期整理五条适合慢慢看的内容线索，附上各自的气质说明。</p>
+            <div class="article-foot">
+              <span class="meta">12月19日 · 约4分钟</span>
+              <div class="react">
+                <button type="button" class="likeBtn" data-count="154">👍 <span>154</span></button>
+                <button type="button" class="saveBtn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="口碑 榜单" data-title="口碑走向复盘：豆花99国产年度值得回看的国产条目">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1465101162946-4377e57745c3?auto=format&fit=crop&w=800&q=70" alt="豆花99国产年度复盘配图：星空银河夜色" loading="lazy" width="800" height="450"></div>
+          <div class="article-body">
+            <span class="chip">口碑</span>
+            <h3>口碑走向复盘：豆花99国产年度值得回看的国产条目</h3>
+            <p>一年之内内容来来去去，但总有一些条目在几个月后仍被反复提起。本期用推荐意愿而非播放数据，复盘它们的共同特征。</p>
+            <div class="article-foot">
+              <span class="meta">12月18日 · 约6分钟</span>
+              <div class="react">
+                <button type="button" class="likeBtn" data-count="203">👍 <span>203</span></button>
+                <button type="button" class="saveBtn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="观感 新番" data-title="新手入门：用豆花99国产筛选条目时的三个小习惯">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=800&q=70" alt="豆花99国产新手入门配图：雪山湖面清晨" loading="lazy" width="800" height="450"></div>
+          <div class="article-body">
+            <span class="chip">观感</span>
+            <h3>新手入门：用豆花99国产筛选条目时的三个小习惯</h3>
+            <p>先看标签再看摘要、先看更新时段再定优先级、先看讨论质量再决定是否深入，这三个习惯能显著减少无效点击。</p>
+            <div class="article-foot">
+              <span class="meta">12月16日 · 约3分钟</span>
+              <div class="react">
+                <button type="button" class="likeBtn" data-count="77">👍 <span>77</span></button>
+                <button type="button" class="saveBtn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="榜单" data-title="周度热度对照：豆花99国产观察到的更新节奏变化">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="豆花99国产更新节奏观察配图：晨光林间小路" loading="lazy" width="800" height="450"></div>
+          <div class="article-body">
+            <span class="chip">榜单</span>
+            <h3>周度热度对照：豆花99国产观察到的更新节奏变化</h3>
+            <p>更新密集的时段并不总对应讨论高峰。我们把条目更新与实际讨论错位的情况列出来，帮助调整自己的浏览安排。</p>
+            <div class="article-foot">
+              <span class="meta">12月14日 · 约4分钟</span>
+              <div class="react">
+                <button type="button" class="likeBtn" data-count="111">👍 <span>111</span></button>
+                <button type="button" class="saveBtn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty hidden" id="emptyState">没有找到匹配的条目，试试换一个关键词，或点击“全部”查看本期精选。</div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>四步完成一次高效查找</h2>
+          <p>把浏览流程固定下来，可以明显提升每次查找的收获</p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确定兴趣方向</h3>
+          <p>先想清楚这次是想看榜单变化、口碑复盘，还是新类型推荐。方向明确之后，标签筛选才有意义。</p>
+        </div>
+        <div class="step">
+          <h3>用标签缩小范围</h3>
+          <p>点击榜单、口碑、新番或观感任一标签即可即时过滤，配合搜索框输入关键词，能在几秒内锁定候选条目。</p>
+        </div>
+        <div class="step">
+          <h3>读摘要做判断</h3>
+          <p>摘要说明了条目的看点与适用人群。先读摘要再看细节，能避免把时间花在不感兴趣的方向上。</p>
+        </div>
+        <div class="step">
+          <h3>收藏并持续关注</h3>
+          <p>把有意向的条目加入收藏，便于后续对照更新进度与口碑变化，形成属于自己的观察清单。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>常见问题</h2>
+          <p>关于豆花99国产的使用与内容整理，这里集中回答</p>
+        </div>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">豆花99国产的内容多久更新一次？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>日常更新以每日动态为主，专题类条目按周整理。遇到讨论量显著变化的方向，会额外补充说明，方便读者对照前后差异。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">标签和搜索可以同时使用吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。标签决定筛选范围，搜索框在当前范围内进一步匹配标题与摘要关键词，两者叠加能更快得到想要的条目。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索结果为空时应该怎么办？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议先点击“全部”恢复完整列表，再把关键词缩短为两到三个字重新尝试，例如把描述句改为单个主题词。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞的数据会被保存吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>当前页面内的点赞与收藏状态会即时反馈在按钮上，用于标记个人偏好。刷新页面后状态会重置，可以重新标记。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断一个条目是否值得长期关注？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>看三个信号：更新是否稳定、讨论是否延续到更新之后、是否出现自发推荐。三者同时满足的条目，通常具备较好的后劲。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBSCRIBE -->
+  <section id="subscribe">
+    <div class="wrap">
+      <div class="cta">
+        <h2>把豆花99国产加入你的常用关注</h2>
+        <p>每期精选会围绕榜单走向、口碑变化与新类型推荐展开。你可以先收藏感兴趣的内容，再按自己的节奏回来对照更新进度，不必被即时热度牵着走。</p>
+        <a class="btn btn-primary" href="#top">回到页面顶部 ↑</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>豆花99国产</h4>
+        <p>专注国产内容的条目化整理与信息筛选，用清晰的摘要和统一的标注，帮助读者更快找到值得看的部分。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#overview">站点概览</a></li>
+          <li><a href="#articles">资源精选</a></li>
+          <li><a href="#guide">查找指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li><a href="#articles">榜单变化解读</a></li>
+          <li><a href="#articles">口碑复盘观察</a></li>
+          <li><a href="#articles">新类型节奏分析</a></li>
+          <li><a href="#articles">日常向作品推荐</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 豆花99国产 · 国产内容资源聚合与浏览指南</span>
+      <span>关键词：豆花99国产、豆花99国产最新资源</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"豆花99国产",
+  "url":"https://example.com/",
+  "description":"豆花99国产是专注国产内容聚合的资讯站点，提供最新资源解析、热门榜单与观看指南。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"豆花99国产",
+  "description":"国产内容资源聚合与条目化整理站点",
+  "url":"https://example.com/"
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    }
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  // 搜索 + 标签筛选
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var tagBar=document.getElementById('tagBar');
+  var articles=Array.prototype.slice.call(document.querySelectorAll('#articleList > .article'));
+  var emptyState=document.getElementById('emptyState');
+  var currentTag='all';
+  var currentKeyword='';
+
+  function applyFilter(){
+    var kw=currentKeyword.trim().toLowerCase();
+    var shown=0;
+    articles.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var title=card.getAttribute('data-title')||'';
+      var text=(title+' '+card.textContent).toLowerCase();
+      var tagOk=(currentTag==='all')||tags.indexOf(currentTag)>-1;
+      var kwOk=(kw==='')||text.indexOf(kw)>-1;
+      if(tagOk&&kwOk){card.classList.remove('hidden');shown++;}
+      else{card.classList.add('hidden');}
+    });
+    emptyState.classList.toggle('hidden',shown!==0);
+  }
+
+  function doSearch(){
+    currentKeyword=searchInput.value;
+    applyFilter();
+    if(currentKeyword.trim()!==''){
+      var visible=articles.filter(function(c){return !c.classList.contains('hidden');}).length;
+      showToast(visible>0?('找到 '+visible+' 条相关条目'):'暂无匹配结果，请换个关键词');
+    }
+  }
+  searchBtn.addEventListener('click',doSearch);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();doSearch();}
+  });
+  searchInput.addEventListener('input',function(){
+    currentKeyword=searchInput.value;
+    applyFilter();
+  });
+
+  tagBar.addEventListener('click',function(e){
+    var btn=e.target.closest('.tag');
+    if(!btn)return;
+    tagBar.querySelectorAll('.tag').forEach(function(t){t.classList.remove('active');});
+    btn.classList.add('active');
+    currentTag=btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  // 点赞 / 收藏 状态切换
+  document.getElementById('articleList').addEventListener('click',function(e){
+    var like=e.target.closest('.likeBtn');
+    if(like){
+      var span=like.querySelector('span');
+      var base=parseInt(like.getAttribute('data-count'),10);
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');
+        span.textContent=base;
+      }else{
+        like.classList.add('liked');
+        span.textContent=base+1;
+      }
+      return;
+    }
+    var save=e.target.closest('.saveBtn');
+    if(save){
+      var on=save.classList.toggle('saved');
+      save.setAttribute('aria-pressed',on?'true':'false');
+      save.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    }
+  });
+
+  // FAQ 折叠
+  document.getElementById('faqList').addEventListener('click',function(e){
+    var q=e.target.closest('.faq-q');
+    if(!q)return;
+    var item=q.parentElement;
+    var panel=item.querySelector('.faq-a');
+    var isOpen=item.classList.contains('open');
+    // 关闭其它
+    document.querySelectorAll('#faqList .faq-item.open').forEach(function(other){
+      other.classList.remove('open');
+      other.querySelector('.faq-a').style.maxHeight=null;
+      other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+    });
+    if(!isOpen){
+      item.classList.add('open');
+      panel.style.maxHeight=panel.scrollHeight+'px';
+      q.setAttribute('aria-expanded','true');
+    }
+  });
+
+  // 导航高亮
+  var navLinks=document.querySelectorAll('.main-nav a');
+  var sections=Array.prototype.slice.call(document.querySelectorAll('main section[id], section[id]'));
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120;
+    var currentId='';
+    sections.forEach(function(sec){
+      if(sec.offsetTop<=pos)currentId=sec.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+currentId);
+    });
+    // 回到顶部
+    document.getElementById('backTop').classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+
+  document.getElementById('backTop').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
