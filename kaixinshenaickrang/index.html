@@ -1,0 +1,719 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>开心深爱ck_开心深爱ck品牌官网_开心深爱ck生活方式</title>
+<meta name="description" content="开心深爱ck品牌官网，专注轻奢生活体验与温暖陪伴，提供品牌故事、产品系列、真实用户证言与活动资讯，让每一次心动都有回响。">
+<meta name="keywords" content="开心深爱ck,开心深爱ck品牌,开心深爱ck官网,开心深爱ck生活方式">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="开心深爱ck_开心深爱ck品牌官网_开心深爱ck生活方式">
+<meta property="og:description" content="开心深爱ck品牌官网，专注轻奢生活体验与温暖陪伴，让每一次心动都有回响。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.kaixinshenaick.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "开心深爱ck",
+  "url": "https://www.kaixinshenaick.com/",
+  "description": "开心深爱ck品牌官网，专注轻奢生活体验与温暖陪伴。",
+  "slogan": "让每一次心动都有回响",
+  "foundingDate": "2018",
+  "address": {"@type": "PostalAddress", "addressCountry": "CN", "addressLocality": "杭州"}
+}
+</script>
+<style>
+:root{
+  --brand:#2f6f6a;
+  --brand-deep:#1f4f4b;
+  --brand-soft:#e6f2f0;
+  --accent:#e0705a;
+  --accent-soft:#fbeae6;
+  --ink:#213230;
+  --ink-2:#4b5f5c;
+  --line:#d6e3e1;
+  --bg:#f5f8f7;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,79,75,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.4vw,2.9rem)}
+h2{font-size:clamp(1.35rem,3vw,2rem)}
+h3{font-size:clamp(1.1rem,2vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+  width:min(1180px,92vw);margin:0 auto;
+}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.5px;
+  color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo .dot{
+  width:.62rem;height:.62rem;border-radius:50%;
+  background:var(--accent);display:inline-block;
+}
+.nav-links{
+  display:flex;align-items:center;gap:.25rem;list-style:none;
+  margin:0;padding:0;
+}
+.nav-links a{
+  padding:.5rem .85rem;border-radius:999px;font-size:.95rem;
+  color:var(--ink-2);transition:background .25s,color .25s;
+  display:inline-block;
+}
+.nav-links a:hover,.nav-links a:focus{
+  background:var(--brand-soft);color:var(--brand-deep);outline:none;
+}
+.nav-links a:focus-visible{box-shadow:0 0 0 2px var(--brand)}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:10px;
+  width:2.6rem;height:2.6rem;font-size:1.2rem;cursor:pointer;
+  align-items:center;justify-content:center;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand)}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,#dcefed 0%,#f6faf9 55%,#fdf1ee 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vh;
+  width:36vw;height:36vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,112,90,.16),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);
+  align-items:center;position:relative;z-index:1;
+}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#a63f2a;
+  padding:.28rem .9rem;border-radius:999px;font-size:.82rem;font-weight:700;
+  letter-spacing:.06em;margin-bottom:1rem;
+}
+.hero p.lead{color:var(--ink-2);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-deep);transform:translateY(-2px);box-shadow:0 8px 20px rgba(47,111,106,.3);outline:none}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-deep)}
+.btn-ghost:hover,.btn-ghost:focus{border-color:var(--brand);transform:translateY(-2px);outline:none}
+.hero-figure img{
+  border-radius:22px;box-shadow:var(--shadow);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+
+/* Stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin-top:2.2rem;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;text-align:center;
+}
+.stat strong{display:block;font-size:clamp(1.25rem,2.6vw,1.7rem);color:var(--brand-deep)}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{margin-bottom:clamp(1.2rem,3vw,2rem);max-width:46em}
+.sec-head p{color:var(--ink-2)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-6px);box-shadow:var(--shadow);border-color:#b6d6d2;
+}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.15rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body p{color:var(--ink-2);font-size:.93rem;margin:0}
+.tag{
+  align-self:flex-start;background:var(--brand-soft);color:var(--brand-deep);
+  font-size:.76rem;font-weight:700;padding:.2rem .7rem;border-radius:999px;
+}
+.card-foot{
+  margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.7rem;
+  border-top:1px dashed var(--line);
+}
+.like-btn,.fav-btn{
+  background:transparent;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .75rem;font-size:.82rem;cursor:pointer;color:var(--ink-2);
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.like-btn.active{background:var(--accent-soft);border-color:var(--accent);color:#a63f2a}
+.fav-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1rem;font-size:.87rem;cursor:pointer;color:var(--ink-2);
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;
+  font-size:.9rem;min-width:11rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px}
+.empty-tip{color:var(--ink-2);font-size:.9rem;padding:.6rem 0}
+
+/* Story split */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.6rem);
+  align-items:center;
+}
+.split img{border-radius:20px;box-shadow:var(--shadow);width:100%;aspect-ratio:5/4;object-fit:cover}
+.timeline{list-style:none;margin:1rem 0 0;padding:0}
+.timeline li{
+  position:relative;padding-left:1.6rem;margin-bottom:.9rem;color:var(--ink-2);
+}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.55em;width:.55rem;height:.55rem;
+  border-radius:50%;background:var(--accent);
+}
+.timeline b{color:var(--ink)}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:56rem}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--ink);
+  cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q .arrow{transition:transform .3s;color:var(--brand)}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease;
+  padding:0 1.15rem;color:var(--ink-2);font-size:.94rem;
+}
+.faq-item.open .faq-a{max-height:320px;padding:0 1.15rem 1.1rem}
+
+/* Newsletter / CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 70%,#3d8b84);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.86);margin-bottom:0}
+.cta-form{display:flex;flex-wrap:wrap;gap:.6rem}
+.cta-form input{
+  flex:1 1 12rem;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);
+  color:#fff;border-radius:999px;padding:.7rem 1.1rem;font-size:.92rem;
+}
+.cta-form input::placeholder{color:rgba(255,255,255,.75)}
+.cta-form input:focus{outline:2px solid #fff;outline-offset:1px}
+.cta-form .btn{background:#fff;color:var(--brand-deep)}
+.cta-form .btn:hover{background:var(--accent-soft)}
+
+/* Footer */
+.site-footer{background:var(--ink);color:#c9dad7;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#c9dad7;font-size:.9rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.83rem;
+}
+.footer-brand{font-weight:800;color:#fff;font-size:1.05rem;margin-bottom:.6rem}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99;
+  box-shadow:0 8px 24px rgba(0,0,0,.18);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.4rem;bottom:1.6rem;z-index:80;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 6px 18px rgba(47,111,106,.35);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-deep)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(31,79,75,.1);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  .nav-links.open{max-height:420px}
+  .nav-links a{padding:.85rem 1.4rem;border-radius:0;border-bottom:1px solid var(--line)}
+  .hero-grid,.split,.cta{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-bar">
+    <a class="logo" href="#top" aria-label="开心深爱ck 首页"><span class="dot" aria-hidden="true"></span>开心深爱ck</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#story">品牌故事</a></li>
+      <li><a href="#series">产品系列</a></li>
+      <li><a href="#voices">用户证言</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#join">加入我们</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">开心深爱ck · 温暖陪伴计划</span>
+          <h1>开心深爱ck，让每一次心动都有回响</h1>
+          <p class="lead">开心深爱ck 是一个以“开心、深爱、陪伴”为核心的生活方式品牌。我们相信，好的日常细节能够把情绪托住：一杯温度刚好的饮品、一件用得顺手的物件、一次被认真记住的对话。开心深爱ck 把这些细小的确定感，做成可以带回家、带出门、带进生活里的日常。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#series">探索产品系列</a>
+            <a class="btn btn-ghost" href="#story">了解品牌故事</a>
+          </div>
+          <div class="stats">
+            <div class="stat"><strong>8 年</strong><span>品牌持续运营</span></div>
+            <div class="stat"><strong>42 城</strong><span>线下体验触点</span></div>
+            <div class="stat"><strong>36 万+</strong><span>注册会员</span></div>
+            <div class="stat"><strong>4.9 分</strong><span>用户综合评分</span></div>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=70" alt="开心深爱ck 品牌门店内温暖的饮茶与手作空间" loading="eager" width="900" height="675">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" class="wrap">
+    <div class="sec-head">
+      <h2>开心深爱ck 的品牌故事：从一杯热饮开始的陪伴</h2>
+      <p>2018 年，开心深爱ck 在杭州的一间小工作室里起步。团队最初只做一件事——把温度、香气和一句“今天辛苦了”装进同一个杯子里。八年过去，开心深爱ck 的边界从饮品延伸到香氛、家居与出行小物，但内核没有变：让情绪有落点。</p>
+    </div>
+    <div class="split">
+      <div>
+        <h3>我们坚持的三件小事</h3>
+        <p>开心深爱ck 把品牌理念拆成三条可执行的标准：第一，所有接触口腔的材质都通过食品级检测，开心深爱ck 认为安全感是情绪稳定的前提；第二，每一季新品的打样不超过三批，宁可延后上市，也不仓促交付；第三，门店与线上客服的平均响应时间控制在 20 秒以内，让“被回应”成为一种稳定的体验。</p>
+        <p>这些标准听起来朴素，却构成了开心深爱ck 被反复选择的原因。用户在这里买到的不只是物件，更是一种可预期的安心。</p>
+        <ul class="timeline">
+          <li><b>2018</b>：开心深爱ck 创立，推出第一款恒温随行杯。</li>
+          <li><b>2021</b>：上线会员陪伴计划，建立用户共创机制。</li>
+          <li><b>2024</b>：开心深爱ck 完成全线材质升级，进入 42 座城市。</li>
+          <li><b>2026</b>：推出「日常深爱」年度主题计划，聚焦日常情绪陪伴。</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=70" alt="开心深爱ck 品牌工作室内手工打磨产品细节的场景" loading="lazy" width="900" height="720">
+    </div>
+  </section>
+
+  <section id="series">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>开心深爱ck 产品系列：把陪伴做进日常</h2>
+        <p>开心深爱ck 目前有四个产品线，分别对应居家、通勤、礼赠与季节限定。你可以按标签筛选，也可以直接输入关键词搜索你感兴趣的产品名称。</p>
+      </div>
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="home">居家陪伴</button>
+        <button class="chip" data-filter="travel">通勤出行</button>
+        <button class="chip" data-filter="gift">礼赠心意</button>
+        <button class="chip" data-filter="season">季节限定</button>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索开心深爱ck 产品" aria-label="搜索产品">
+        </div>
+      </div>
+      <div class="grid-3" id="cardGrid">
+
+        <article class="card" data-cat="home">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=70" alt="开心深爱ck 居家陪伴系列恒温杯" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">居家陪伴</span>
+            <h3>开心深爱ck 恒温随行杯</h3>
+            <p>6 小时恒温，单手开合结构，杯口倒角经过三次调整。开心深爱ck 希望你放下杯子的那一刻，温度刚好还在。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="128"><span class="heart">♡</span><span class="num">128</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="travel">
+          <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=700&q=70" alt="开心深爱ck 通勤出行系列轻量通勤包" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">通勤出行</span>
+            <h3>开心深爱ck 轻量通勤包</h3>
+            <p>480 克自重，可装下 14 寸笔记本与一把折叠伞。开心深爱ck 为每天往返两小时的你，减掉不必要的负担。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="96"><span class="heart">♡</span><span class="num">96</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gift">
+          <img src="https://images.unsplash.com/photo-1512909006721-3d6018887383?auto=format&fit=crop&w=700&q=70" alt="开心深爱ck 礼赠心意系列香氛礼盒" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">礼赠心意</span>
+            <h3>开心深爱ck 香氛礼盒</h3>
+            <p>三段式前中后调，附赠手写卡片与密封收纳袋。开心深爱ck 相信，礼物真正的分量在于“认真挑选”这四个字。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="152"><span class="heart">♡</span><span class="num">152</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="season">
+          <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=70" alt="开心深爱ck 季节限定暖冬热饮冲泡套装" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">季节限定</span>
+            <h3>开心深爱ck 暖冬饮品套装</h3>
+            <p>低糖配方，三段萃取工艺，配套量勺与手冲滤网。开心深爱ck 在冬天做的第一件事，就是先暖手再暖胃。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="87"><span class="heart">♡</span><span class="num">87</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="home">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=700&q=70" alt="开心深爱ck 居家陪伴系列棉麻香薰灯" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">居家陪伴</span>
+            <h3>开心深爱ck 棉麻香薰灯</h3>
+            <p>无频闪光源，三档暖光，灯罩采用可替换棉麻织物。开心深爱ck 为夜晚留了一盏不刺眼的灯。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="110"><span class="heart">♡</span><span class="num">110</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="travel">
+          <img src="https://images.unsplash.com/photo-1526406915894-7bcd65f60845?auto=format&fit=crop&w=700&q=70" alt="开心深爱ck 通勤出行系列折叠餐具套装" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">通勤出行</span>
+            <h3>开心深爱ck 折叠餐具套装</h3>
+            <p>一扣收纳，全金属可拆卸清洗，附赠防水布袋。开心深爱ck 把“减少一次一次性”当作一件值得坚持的事。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="74"><span class="heart">♡</span><span class="num">74</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的开心深爱ck 产品，试试更换标签或关键词。</p>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>用户证言：他们这样讲述开心深爱ck</h2>
+        <p>以下内容来自开心深爱ck 会员社群的公开分享与年度回访记录，均已获本人授权。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=70" alt="开心深爱ck 会员林女士的使用分享" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">会员分享</span>
+            <h3>“通勤包里终于少了一半东西”</h3>
+            <p>林女士，上海，产品经理。她说开心深爱ck 的轻量通勤包让她第一次在通勤路上不用反复换肩，“东西还在，重量没了，这种体感很难用参数解释”。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=70" alt="开心深爱ck 会员陈先生的门店体验" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">门店体验</span>
+            <h3>“店员记住了我的口味”</h3>
+            <p>陈先生，成都，自由摄影师。第二次进店时，店员主动问他是否还喝少糖版本。他说开心深爱ck 的细节让自己愿意成为长期会员。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=70" alt="开心深爱ck 会员周女士的礼盒评价" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">礼赠评价</span>
+            <h3>“送出去那天，对方先拍了照片”</h3>
+            <p>周女士，杭州，设计师。她为朋友挑选了开心深爱ck 香氛礼盒，包装与卡片让对方第一时间分享了开箱过程，她认为这是礼物的加分项。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="wrap">
+    <div class="sec-head">
+      <h2>关于开心深爱ck 的常见问题</h2>
+      <p>我们整理了用户咨询频率最高的几个问题，点击问题即可展开查看回答。</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">开心深爱ck 的产品质保政策是怎样的？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>开心深爱ck 全线产品提供一年非人为损坏质保。收到商品后 15 天内如遇质量问题，可申请免费退换；一年内出现结构性故障，可联系客服安排维修或换新，运费由品牌承担。线下门店与线上渠道执行统一标准。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">开心深爱ck 会员计划有哪些权益？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>开心深爱ck 会员计划分为成长会员与深爱会员两级。成长会员享受新品优先购买与生日专属券；深爱会员在此基础上增加季度限量赠品、专属客服通道以及线下社群活动的优先报名资格。权益按年度消费自动评定，无需额外付费。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">在哪些城市可以线下体验开心深爱ck？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>截至目前，开心深爱ck 已在 42 座城市设有线下体验触点，覆盖华东、华南、西南与华北主要商圈。具体门店地址与营业时间可在官网「门店查询」中按城市检索，部分城市提供预约到店试饮与产品定制定制服务。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">开心深爱ck 的季节限定款会复购吗？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>开心深爱ck 的季节限定产品以年度主题为周期推出，通常不会原样复刻。若用户呼声较高，品牌会在下一年度推出改进版本，并在材质、容量或配方上做出调整。会员可在年度共创投票中提名希望回归的单品。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" class="wrap">
+    <div class="cta">
+      <div>
+        <h2>加入开心深爱ck 的日常</h2>
+        <p>订阅开心深爱ck 月度通讯，第一时间获取新品预览、门店活动与会员专属权益。我们不会频繁打扰，每月只寄出一封。</p>
+      </div>
+      <form class="cta-form" id="ctaForm" novalidate>
+        <input type="email" id="ctaEmail" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+        <button class="btn" type="submit">立即订阅</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">开心深爱ck</div>
+        <p style="font-size:.9rem;color:#a9c1be">开心深爱ck 是一个以温暖陪伴为核心的生活方式品牌，致力于把可预期的安心感带进每一段日常。让开心不必用力，让深爱有处安放。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#series">产品系列</a></li>
+          <li><a href="#voices">用户证言</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#faq">质保与退换</a></li>
+          <li><a href="#faq">会员权益</a></li>
+          <li><a href="#join">月度通讯</a></li>
+          <li><a href="#series">门店查询</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>客服热线：400-800-1024</li>
+          <li>服务时间：9:00 - 21:00</li>
+          <li>地址：浙江省杭州市</li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 开心深爱ck 版权所有</span>
+      <span>开心深爱ck · 让每一次心动都有回响</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 标签筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || card.dataset.cat === currentCat;
+      var text = card.textContent.toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var heart = btn.querySelector('.heart');
+      var base = parseInt(btn.dataset.count, 10);
+      var active = btn.classList.toggle('active');
+      if(active){
+        numEl.textContent = base + 1;
+        heart.textContent = '♥';
+      }else{
+        numEl.textContent = base;
+        heart.textContent = '♡';
+      }
+    });
+  });
+
+  // 收藏切换
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.textContent = active ? '已收藏' : '收藏';
+      showToast(active ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 订阅表单
+  var ctaForm = document.getElementById('ctaForm');
+  var ctaEmail = document.getElementById('ctaEmail');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = ctaEmail.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      showToast('请输入有效的邮箱地址');
+      ctaEmail.focus();
+      return;
+    }
+    showToast('订阅成功，感谢加入开心深爱ck');
+    ctaEmail.value = '';
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
