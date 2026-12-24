@@ -1,0 +1,998 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>acfuns在线观看_二次元番剧在线观看平台_acfuns高清动漫资源</title>
+<meta name="description" content="acfuns在线观看提供二次元番剧、剧场版与国创动画的高清在线观看服务，支持多端播放、弹幕互动与追番收藏，随时轻松看番。">
+<meta name="keywords" content="acfuns在线观看,acfuns,在线观看动漫,二次元番剧,高清在线观看">
+<link rel="canonical" href="https://www.acfuns.example/">
+<meta property="og:title" content="acfuns在线观看_二次元番剧在线观看平台">
+<meta property="og:description" content="acfuns在线观看，追更高分番剧与剧场版动画，高清流畅、多端同步、弹幕互动。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#5b4bff;
+  --brand-2:#ff5c9d;
+  --brand-soft:#eef0ff;
+  --ink:#14172a;
+  --ink-2:#3b4260;
+  --line:#e3e6f3;
+  --bg:#f7f8fd;
+  --card:#ffffff;
+  --ok:#12a07a;
+  --shadow:0 10px 30px rgba(30,34,70,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:1rem;top:1rem}
+
+/* 顶部条 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand),var(--brand-2));
+  color:#fff;font-size:.82rem;text-align:center;padding:.45rem 1rem;letter-spacing:.02em;
+}
+/* 导航 */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  max-width:1200px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.02em;
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  display:flex;align-items:center;gap:.45rem;white-space:nowrap;
+}
+.logo .dot{
+  width:.85rem;height:.85rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  box-shadow:0 0 0 4px rgba(91,75,255,.15);
+}
+.nav-menu{
+  display:flex;gap:.3rem;margin-left:auto;align-items:center;flex-wrap:wrap;
+}
+.nav-menu a{
+  padding:.45rem .8rem;border-radius:99px;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-menu a:hover,.nav-menu a:focus-visible{background:var(--brand-soft);color:var(--brand)}
+.nav-menu a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);color:var(--brand);
+  border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+@media(max-width:820px){
+  .nav-toggle{display:block}
+  .nav-menu{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.5rem;
+    box-shadow:var(--shadow);
+  }
+  .nav-menu.open{display:flex}
+  .nav-menu a{padding:.75rem 1rem;border-radius:10px}
+}
+
+/* 通用容器 */
+.wrap{max-width:1200px;margin:0 auto;padding:0 1.2rem}
+section{padding:3.4rem 0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand);background:var(--brand-soft);padding:.28rem .8rem;border-radius:99px;
+  margin-bottom:1rem;text-transform:uppercase;
+}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem);line-height:1.28;letter-spacing:-.01em}
+h2{font-size:clamp(1.35rem,2.6vw,1.95rem);line-height:1.35;margin-bottom:.6rem}
+h3{font-size:1.05rem;line-height:1.5;margin-bottom:.4rem}
+p{color:var(--ink-2)}
+.lead{font-size:1.02rem;color:var(--ink-2);max-width:62ch}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -8%,rgba(255,92,157,.20),transparent 62%),
+    radial-gradient(700px 460px at 4% 106%,rgba(91,75,255,.18),transparent 60%),
+    linear-gradient(180deg,#eef0ff 0%,#f7f8fd 100%);
+  padding:3.2rem 0 3.6rem;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:1.6rem}}
+.hero h1 span{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.78rem 1.5rem;border-radius:99px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 22px rgba(91,75,255,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(91,75,255,.40)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stats div span{font-size:.83rem;color:var(--ink-2)}
+.hero-visual{position:relative}
+.hero-visual .ph{
+  border-radius:22px;overflow:hidden;box-shadow:0 22px 50px rgba(40,30,90,.18);
+  border:1px solid #fff;background:#fff;
+}
+.hero-visual .ph img{aspect-ratio:16/11;object-fit:cover}
+.badge-float{
+  position:absolute;bottom:-18px;left:-14px;background:#fff;border-radius:14px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.82rem;font-weight:700;color:var(--ink);
+  display:flex;align-items:center;gap:.5rem;
+}
+.badge-float i{width:.6rem;height:.6rem;border-radius:50%;background:var(--ok);display:inline-block;box-shadow:0 0 0 4px rgba(18,160,122,.16)}
+@media(max-width:560px){.badge-float{left:.5rem;bottom:-14px;font-size:.75rem}}
+
+/* 栏目头 */
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.sec-head .lead{margin-top:.4rem}
+
+/* 筛选标签 */
+.chips{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:99px;font-size:.87rem;cursor:pointer;font-weight:600;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(91,75,255,.28)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:1024px){.grid-4{grid-template-columns:repeat(2,1fr)};.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.grid-3,.grid-2,.grid-4{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d6d9f5}
+.card-media{position:relative;overflow:hidden;background:#e9ecf9}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(20,23,42,.72);color:#fff;
+  font-size:.72rem;padding:.22rem .6rem;border-radius:99px;backdrop-filter:blur(4px);font-weight:600;
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1rem;color:var(--ink)}
+.card-body p{font-size:.88rem;line-height:1.7;flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.2rem}
+.card-meta em{font-style:normal;font-size:.78rem;color:#7a819c}
+.card-actions{display:flex;gap:.5rem;align-items:center}
+.mini{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:99px;padding:.28rem .7rem;font-size:.78rem;cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;
+  transition:.18s;font-family:inherit;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.mini.liked{background:rgba(255,92,157,.12);border-color:var(--brand-2);color:#d8347a}
+.mini.saved{background:rgba(91,75,255,.12);border-color:var(--brand);color:var(--brand)}
+.mini.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* 搜索 */
+.search-box{display:flex;gap:.6rem;margin-bottom:1.2rem;flex-wrap:wrap}
+.search-box input{
+  flex:1;min-width:220px;padding:.72rem 1.1rem;border-radius:99px;border:1px solid var(--line);
+  background:#fff;font-size:.93rem;font-family:inherit;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(91,75,255,.12);outline:none}
+.feedback-line{font-size:.85rem;color:var(--ink-2);min-height:1.4em;margin-bottom:1rem}
+
+/* 数据条 */
+.stats-band{
+  background:linear-gradient(120deg,#1b1f3b,#3a2f7a 55%,#7b3d86);
+  color:#fff;border-radius:24px;padding:2.6rem 2rem;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center;
+}
+@media(max-width:820px){.stats-band{grid-template-columns:repeat(2,1fr);padding:2rem 1.2rem}}
+.stats-band strong{display:block;font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.2}
+.stats-band span{font-size:.85rem;opacity:.82}
+
+/* 图文交错 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+@media(max-width:880px){.split{grid-template-columns:1fr;gap:1.6rem}}
+.split-media img{border-radius:20px;box-shadow:var(--shadow)}
+.list-check{margin-top:1.2rem;display:flex;flex-direction:column;gap:.75rem}
+.list-check li{display:flex;gap:.7rem;font-size:.93rem;color:var(--ink-2)}
+.list-check li::before{
+  content:"✓";flex:0 0 1.35rem;height:1.35rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand);font-weight:800;font-size:.75rem;
+  display:grid;place-items:center;margin-top:.28rem;
+}
+
+/* 评论 */
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;margin-bottom:.9rem;
+}
+.comment-head{display:flex;align-items:center;gap:.6rem;margin-bottom:.4rem}
+.avatar{
+  width:2rem;height:2rem;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;font-size:.8rem;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));flex:0 0 auto;
+}
+.comment-head b{font-size:.9rem}
+.comment-head time{font-size:.76rem;color:#8b91a8;margin-left:auto}
+.comment p{font-size:.9rem}
+.comment .more{font-size:.8rem;color:var(--brand);cursor:pointer;background:none;border:none;font-family:inherit;font-weight:700;padding:.2rem 0}
+.comment .more:hover{text-decoration:underline}
+
+/* FAQ */
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;margin-bottom:.75rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details.faq[open]{border-color:#cfd3f5;box-shadow:var(--shadow)}
+details.faq summary{
+  cursor:pointer;font-weight:700;font-size:.95rem;color:var(--ink);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";font-size:1.2rem;color:var(--brand);flex:0 0 auto;transition:transform .2s}
+details.faq[open] summary::after{content:"−"}
+details.faq p{margin-top:.7rem;font-size:.9rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;
+  border-radius:24px;padding:2.8rem 2rem;text-align:center;
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.9);max-width:58ch;margin:.6rem auto 0}
+.cta .btn{background:#fff;color:var(--brand);margin-top:1.5rem}
+.cta .btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.18)}
+
+/* 页脚 */
+footer.site{background:#14172a;color:#c9cde0;padding:3rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+@media(max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.foot-grid{grid-template-columns:1fr}}
+footer.site h4{color:#fff;font-size:.95rem;margin-bottom:.8rem;letter-spacing:.02em}
+footer.site a{color:#c9cde0;font-size:.88rem;display:block;padding:.22rem 0;transition:color .2s}
+footer.site a:hover{color:#fff}
+footer.site p{color:#9aa1bd;font-size:.86rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.10);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8b91ad;
+}
+
+/* 回到顶部 & Toast */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(91,75,255,.36);opacity:0;pointer-events:none;transition:.28s;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#14172a;color:#fff;padding:.7rem 1.3rem;border-radius:99px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:90;box-shadow:0 12px 30px rgba(0,0,0,.28);
+  max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,23,42,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:100;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);animation:pop .22s ease-out;
+}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:none}}
+.modal h3{font-size:1.1rem;margin-bottom:.7rem}
+.modal p{font-size:.9rem}
+.modal .modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.3rem;flex-wrap:wrap}
+.modal-close{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:99px;
+  padding:.5rem 1rem;font-size:.88rem;cursor:pointer;font-family:inherit;font-weight:600;
+}
+.modal-close:hover{border-color:var(--brand);color:var(--brand)}
+
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.note{font-size:.8rem;color:#8b91a8;margin-top:.9rem}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">acfuns在线观看 · 番剧与剧场版同步追更 · 多端云同步播放记录</div>
+
+<header class="site">
+  <nav class="nav" aria-label="主导航">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>acfuns在线观看</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">☰ 菜单</button>
+    <ul class="nav-menu" id="navMenu">
+      <li><a class="active" href="#top">首页</a></li>
+      <li><a href="#hot">热门番剧</a></li>
+      <li><a href="#guide">观看指南</a></li>
+      <li><a href="#library">资源库</a></li>
+      <li><a href="#voice">用户口碑</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- 首屏 -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">acfuns · 二次元在线观看</span>
+        <h1>acfuns在线观看，让每一部<span>番剧</span>都准时抵达你的屏幕</h1>
+        <p class="lead" style="margin-top:1.1rem">
+          acfuns在线观看专注二次元番剧、剧场版与国创动画的在线播放体验。从季度新番到经典补番，从弹幕互动到多端续播，
+          我们希望在简洁的页面里，把高清、流畅、轻打扰的观看方式交到你手上。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览资源库 →</a>
+          <a class="btn btn-ghost" href="#guide">先看观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4200+</strong><span>部番剧与剧场版</span></div>
+          <div><strong>1080P</strong><span>高清在线观看</span></div>
+          <div><strong>0 广告</strong><span>播放前不打断</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="ph">
+          <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=900&q=70"
+               alt="acfuns在线观看平台的二次元番剧播放界面与动漫角色插画" loading="eager" width="900" height="619">
+        </div>
+        <div class="badge-float"><i aria-hidden="true"></i>本季新番已更新 · 每日 20:00 追更</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热门番剧 -->
+  <section id="hot">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">本周热度榜</span>
+          <h2>正在 acfuns在线观看 被追更的番剧</h2>
+          <p class="lead">以下几部作品在本季收获了不少讨论，题材覆盖热血、日常、悬疑与治愈，适合按心情挑选。</p>
+        </div>
+      </div>
+      <div class="chips" id="chips" role="tablist" aria-label="番剧题材筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="热血">热血</button>
+        <button class="chip" data-filter="日常">日常</button>
+        <button class="chip" data-filter="悬疑">悬疑</button>
+        <button class="chip" data-filter="治愈">治愈</button>
+      </div>
+
+      <div class="grid grid-3" id="animeGrid">
+        <article class="card" data-cat="热血">
+          <div class="card-media">
+            <span class="tag">热血 · 连载中</span>
+            <img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=700&q=70"
+                 alt="热血番剧《星海哨兵》在acfuns在线观看的机甲战斗画面" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>星海哨兵</h3>
+            <p>少年驾驶员与退役哨兵机并肩守护轨道站，热血番剧在线观看的节奏爽快，机甲作画密度在本季名列前茅。</p>
+            <div class="card-meta">
+              <em>更新至 12 话</em>
+              <div class="card-actions">
+                <button class="mini like" data-count="1286">♡ 1286</button>
+                <button class="mini save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="日常">
+          <div class="card-media">
+            <span class="tag">日常 · 连载中</span>
+            <img src="https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=700&q=70"
+                 alt="日常番剧《午后的面包房》轻松的镇街场景与acfuns在线观看推荐" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>午后的面包房</h3>
+            <p>小镇面包房里的一日三餐与温柔吐槽，节奏舒缓，适合下班后放空。番剧在线观看页面支持倍速与自动跳片头。</p>
+            <div class="card-meta">
+              <em>更新至 09 话</em>
+              <div class="card-actions">
+                <button class="mini like" data-count="942">♡ 942</button>
+                <button class="mini save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑">
+          <div class="card-media">
+            <span class="tag">悬疑 · 连载中</span>
+            <img src="https://images.unsplash.com/photo-1490136903674-3b2b8b1a1d55?auto=format&fit=crop&w=700&q=70"
+                 alt="悬疑番剧《夜钟第七响》雨夜街巷场景与acfuns在线观看页面" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>夜钟第七响</h3>
+            <p>每集一次反转的都市悬疑，叙事密度高。acfuns在线观看提供完整时间轴预览，方便回看关键线索。</p>
+            <div class="card-meta">
+              <em>更新至 11 话</em>
+              <div class="card-actions">
+                <button class="mini like" data-count="1573">♡ 1573</button>
+                <button class="mini save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="治愈">
+          <div class="card-media">
+            <span class="tag">治愈 · 已完结</span>
+            <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=700&q=70"
+                 alt="治愈系剧场版《海边的空房间》海报与acfuns高清在线观看" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>海边的空房间</h3>
+            <p>为期十二天的海边假期，缓慢地把一段关系讲清楚。已完结作品适合一口气补番，在线观看时支持连续播放。</p>
+            <div class="card-meta">
+              <em>全 12 话 + 剧场版</em>
+              <div class="card-actions">
+                <button class="mini like" data-count="766">♡ 766</button>
+                <button class="mini save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="热血">
+          <div class="card-media">
+            <span class="tag">热血 · 连载中</span>
+            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=700&q=70"
+                 alt="热血番剧《赤羽学院祭》武道场对决镜头，acfuns在线观看推荐" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>赤羽学院祭</h3>
+            <p>校园武道社团的成长线，比赛回作画扎实。在线观看时可按话看弹幕，关键集数支持章节快速跳转。</p>
+            <div class="card-meta">
+              <em>更新至 14 话</em>
+              <div class="card-actions">
+                <button class="mini like" data-count="1104">♡ 1104</button>
+                <button class="mini save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑">
+          <div class="card-media">
+            <span class="tag">悬疑 · 剧场版</span>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70"
+                 alt="剧场版《静止的登山者》雪山夜景海报，acfuns在线观看高清资源" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>静止的登山者</h3>
+            <p>一部以山难为背景的剧场版动画，节奏克制、氛围浓烈。高清在线观看模式下，雪线与光影层次表现更完整。</p>
+            <div class="card-meta">
+              <em>剧场版 · 112 分钟</em>
+              <div class="card-actions">
+                <button class="mini like" data-count="688">♡ 688</button>
+                <button class="mini save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据带 -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="stats-band">
+        <div><strong>4200+</strong><span>收录番剧与剧场版</span></div>
+        <div><strong>86%</strong><span>移动端观看占比</span></div>
+        <div><strong>1.2 秒</strong><span>平均起播时间</span></div>
+        <div><strong>24 小时</strong><span>新番更新提醒</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观看指南 -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">观看指南</span>
+          <h2>怎样在 acfuns在线观看 获得更顺畅的补番体验</h2>
+          <p class="lead">好的在线观看平台不只是播放器，还包括清晰的信息组织、可靠的续播记录，以及不过度打扰的界面。</p>
+        </div>
+      </div>
+
+      <div class="split">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=860&q=70"
+               alt="用户在acfuns在线观看平台的多端设备上追番的场景" loading="lazy" width="860" height="573">
+        </div>
+        <div>
+          <h3>从搜索到播放，三步即可开始</h3>
+          <p style="margin-top:.5rem">
+            acfuns在线观看把内容检索做得尽量直白：输入作品名、声优名或题材，即可定位到对应番剧。
+            每部作品的详情页都会标注更新进度、放映年份、话数时长与清晰度选项，避免“点开才发现看不了”的犹豫。
+          </p>
+          <ul class="list-check">
+            <li>支持按题材、年份、连载状态筛选，筛选结果即时刷新，不跳转页面。</li>
+            <li>播放记忆与收藏同步，换设备后可以从上次停下的位置继续在线观看。</li>
+            <li>弹幕、倍速、画质与字幕切换集中在一处，操作路径短，不遮挡画面。</li>
+            <li>移动端优先的布局，竖屏下也能单手操作播放控制条。</li>
+          </ul>
+          <p class="note">提示：建议在稳定的家庭网络下选择 1080P，移动流量环境下优先 720P，以减少缓冲等待。</p>
+        </div>
+      </div>
+
+      <div class="grid grid-3" style="margin-top:2.6rem">
+        <article class="card">
+          <div class="card-body">
+            <h3>追更提醒不遗漏</h3>
+            <p>关注的番剧更新后，会在收藏列表中置顶提示。acfuns在线观看把“今天更了什么”放在最显眼的位置，减少反复刷新的时间成本。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>补番按节奏来</h3>
+            <p>对长线作品，系统会按篇章整理话数；短篇与剧场版则单列展示。想临时看一集泡面番，或准备集中补完一季，都能快速筛选。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>画质自动适配</h3>
+            <p>播放器会根据当前带宽在多个清晰度间平滑切换，尽量减少手动操作。观看过程中，弹幕与字幕的显示状态也会被记住。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资源库 -->
+  <section id="library" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">资源库</span>
+          <h2>acfuns在线观看 的资源检索与实时筛选</h2>
+          <p class="lead">输入关键词试试，结果会即时过滤。以下条目覆盖近期上线的番剧、剧场版与原创短篇。</p>
+        </div>
+      </div>
+
+      <div class="search-box">
+        <label class="sr-only" for="searchInput">搜索番剧名称或题材</label>
+        <input id="searchInput" type="search" placeholder="搜索番剧名 / 题材，例如：悬疑、剧场版" autocomplete="off">
+        <button class="btn btn-ghost" id="searchClear">清空</button>
+      </div>
+      <p class="feedback-line" id="searchFeedback" aria-live="polite"></p>
+
+      <div class="grid grid-4" id="resultGrid">
+        <article class="card" data-keywords="星海哨兵 热血 机甲 科幻">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=520&q=70" alt="科幻热血番剧《星海哨兵》的星海画面，acfuns在线观看" loading="lazy" width="520" height="325"></div>
+          <div class="card-body"><h3>星海哨兵</h3><p>热血 · 科幻 · 2026</p></div>
+        </article>
+        <article class="card" data-keywords="午后的面包房 日常 治愈 美食">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=520&q=70" alt="日常治愈番剧《午后的面包房》的烘焙细节图" loading="lazy" width="520" height="325"></div>
+          <div class="card-body"><h3>午后的面包房</h3><p>日常 · 美食 · 2026</p></div>
+        </article>
+        <article class="card" data-keywords="夜钟第七响 悬疑 推理 都市">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=520&q=70" alt="都市悬疑番剧《夜钟第七响》的夜色街景" loading="lazy" width="520" height="325"></div>
+          <div class="card-body"><h3>夜钟第七响</h3><p>悬疑 · 推理 · 2026</p></div>
+        </article>
+        <article class="card" data-keywords="海边的空房间 治愈 剧场版 青春">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=520&q=70" alt="治愈系作品《海边的空房间》的海岸线与天空" loading="lazy" width="520" height="325"></div>
+          <div class="card-body"><h3>海边的空房间</h3><p>治愈 · 青春 · 剧场版</p></div>
+        </article>
+        <article class="card" data-keywords="赤羽学院祭 热血 校园 武道">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=520&q=70" alt="校园热血番剧《赤羽学院祭》的社团训练场景" loading="lazy" width="520" height="325"></div>
+          <div class="card-body"><h3>赤羽学院祭</h3><p>热血 · 校园 · 2026</p></div>
+        </article>
+        <article class="card" data-keywords="静止的登山者 悬疑 剧场版 冒险">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=520&q=70" alt="冒险悬疑剧场版《静止的登山者》的雪山脚画面" loading="lazy" width="520" height="325"></div>
+          <div class="card-body"><h3>静止的登山者</h3><p>悬疑 · 冒险 · 剧场版</p></div>
+        </article>
+        <article class="card" data-keywords="纸飞机档案 日常 原创短篇 治愈">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=520&q=70" alt="原创短篇动画《纸飞机档案》的黄昏天空" loading="lazy" width="520" height="325"></div>
+          <div class="card-body"><h3>纸飞机档案</h3><p>日常 · 原创短篇 · 2025</p></div>
+        </article>
+        <article class="card" data-keywords="灰白信号 科幻 悬疑 赛博">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=520&q=70" alt="科幻悬疑番剧《灰白信号》的轨道卫星画面" loading="lazy" width="520" height="325"></div>
+          <div class="card-body"><h3>灰白信号</h3><p>科幻 · 悬疑 · 2026</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户口碑 -->
+  <section id="voice">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">用户口碑</span>
+          <h2>关于 acfuns在线观看 的真实使用反馈</h2>
+          <p class="lead">以下评论来自长期追番的用户，围绕播放体验、检索效率与界面干扰度展开。</p>
+        </div>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-body">
+            <h3>追番提醒确实省事</h3>
+            <p>“以前要挨个平台查更新时间，现在收藏列表会直接把今天更的置顶。acfuns在线观看 的页面结构很干净，进站三秒就能找到想看的。”<span class="more" data-comment="more1" role="button" tabindex="0">展开更多</span></p>
+            <div class="comment-more" id="more1" hidden>
+              <p style="font-size:.88rem;margin-top:.5rem">补充来说，续播记忆跨设备同步这点很实用：在公司用电脑看到一半，回家打开平板能接着看，不用回想要补到第几分钟。</p>
+            </div>
+            <div class="card-meta"><em>— 追番 6 年的用户「南屿」</em></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-body">
+            <h3>筛选比想象中好用</h3>
+            <p>“按题材筛一下就能看到悬疑和治愈两堆，不用翻十几页。搜索结果也是实时出来的，输一半就有候选。”<span class="more" data-comment="more2" role="button" tabindex="0">展开更多</span></p>
+            <div class="comment-more" id="more2" hidden>
+              <p style="font-size:.88rem;margin-top:.5rem">还希望后续能加播放列表分组功能，比如“通勤看”和“周末补”，现在只能靠收藏夹凑合。</p>
+            </div>
+            <div class="card-meta"><em>— 使用一年的用户「阿柚」</em></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-body">
+            <h3>移动端做功扎实</h3>
+            <p>“手机竖屏播放控制条不挡字幕，倍速和画质切换都在拇指够得到的位置。夜里看完一集自动跳下一话，不需要再点。”<span class="more" data-comment="more3" role="button" tabindex="0">展开更多</span></p>
+            <div class="comment-more" id="more3" hidden>
+              <p style="font-size:.88rem;margin-top:.5rem">弱网环境下切到 720P 的等待时间大概两秒，比同类站点快一点，缓冲策略应该做过优化。</p>
+            </div>
+            <div class="card-meta"><em>— 通勤追番用户「小满」</em></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-body">
+            <h3>剧场版画质在线可看</h3>
+            <p>“剧场版在线观看最怕压缩过度，雪景和暗部糊成一片。在 acfuns 上看《静止的登山者》，雪线层次还是清楚的。”<span class="more" data-comment="more4" role="button" tabindex="0">展开更多</span></p>
+            <div class="comment-more" id="more4" hidden>
+              <p style="font-size:.88rem;margin-top:.5rem">如果能提供双字幕切换就更好了，看一次原版字幕再看一次中文，体验会更完整。</p>
+            </div>
+            <div class="card-meta"><em>— 剧场版爱好者「林间」</em></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">常见问题</span>
+          <h2>acfuns在线观看 使用中的常见疑问</h2>
+          <p class="lead">点击问题即可展开查看说明，覆盖播放、收藏与清晰度相关的高频问题。</p>
+        </div>
+      </div>
+
+      <details class="faq">
+        <summary>为什么有的番剧更新比官网晚半小时？</summary>
+        <p>新番的在线观看资源需要经过清晰度转码与字幕核对，通常在片源发布后半小时内完成上线。追更列表会显示预计更新时间，避免反复刷新等待。</p>
+      </details>
+      <details class="faq">
+        <summary>收藏和观看记录会丢失吗？</summary>
+        <p>在登录状态下，收藏与观看进度会跟随账号同步。更换设备后重新登录即可看到上次停下的位置。未登录时的记录只保存在当前浏览器。</p>
+      </details>
+      <details class="faq">
+        <summary>播放卡顿时如何快速调整？</summary>
+        <p>先在播放器内将清晰度手动切换到 720P，若仍有缓冲，可关闭弹幕显示以减少渲染压力。移动网络环境建议优先使用 720P 档位，等待时间更短。</p>
+      </details>
+      <details class="faq">
+        <summary>如何分享某部番剧的观看页面？</summary>
+        <p>作品详情页与资源卡片都提供分享入口，点击后会生成可复制的链接并给出提示。复制内容包含作品名与在线观看地址，方便发给同好。</p>
+      </details>
+      <details class="faq">
+        <summary>acfuns在线观看 支持哪些设备？</summary>
+        <p>页面按移动端优先设计，手机、平板与桌面浏览器均可正常使用。竖屏与横屏下播放区域会自适应调整，控制条始终保持在可触达范围内。</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <h2>准备好开始今天的追番了吗？</h2>
+        <p>打开 acfuns在线观看，从资源库里挑一部感兴趣的番剧，让放空的一小时有处安放。</p>
+        <a class="btn" href="#library">进入资源库</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>acfuns在线观看</h4>
+        <p>专注二次元番剧、剧场版与原创短篇的在线观看体验，提供高清播放、多端续播与贴心的追更提醒。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#hot">热门番剧</a>
+        <a href="#guide">观看指南</a>
+        <a href="#library">资源库</a>
+        <a href="#voice">用户口碑</a>
+      </div>
+      <div>
+        <h4>题材分类</h4>
+        <a href="#library">热血番剧在线观看</a>
+        <a href="#library">悬疑推理动画</a>
+        <a href="#library">治愈日常番</a>
+        <a href="#library">剧场版高清资源</a>
+      </div>
+      <div>
+        <h4>帮助与反馈</h4>
+        <a href="#faq">常见问题</a>
+        <a href="#" id="copyLink">复制本页链接</a>
+        <a href="#" id="reportBtn">问题反馈</a>
+        <a href="#" id="authorBtn">关于我们</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 acfuns在线观看 · 番剧在线观看平台</span>
+      <span>内容与图片仅用于站点展示，观看请以实际页面为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <div class="modal-actions">
+      <button class="modal-close" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navMenu = document.getElementById('navMenu');
+  navToggle.addEventListener('click', function(){
+    var open = navMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navMenu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+      navMenu.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 题材标签筛选 */
+  var chipWrap = document.getElementById('chips');
+  var cards = document.querySelectorAll('#animeGrid .card');
+  chipWrap.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    chipWrap.querySelectorAll('.chip').forEach(function(c){c.classList.remove('active');});
+    btn.classList.add('active');
+    var f = btn.dataset.filter;
+    cards.forEach(function(card){
+      var show = (f === 'all' || card.dataset.cat === f);
+      card.style.display = show ? '' : 'none';
+    });
+  });
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.mini.like');
+    if(like){
+      var base = parseInt(like.dataset.count, 10);
+      var isLiked = like.classList.toggle('liked');
+      like.textContent = (isLiked ? '♥ ' : '♡ ') + (isLiked ? base + 1 : base);
+      toast(isLiked ? '已点赞，感谢你的喜欢' : '已取消点赞');
+      return;
+    }
+    var save = e.target.closest('.mini.save');
+    if(save){
+      var isSaved = save.classList.toggle('saved');
+      save.textContent = isSaved ? '★ 已收藏' : '☆ 收藏';
+      toast(isSaved ? '已加入收藏，更新时会提醒你' : '已取消收藏');
+    }
+  });
+
+  /* 搜索实时过滤 */
+  var searchInput = document.getElementById('searchInput');
+  var searchFeedback = document.getElementById('searchFeedback');
+  var resultCards = document.querySelectorAll('#resultGrid .card');
+  function doSearch(){
+    var q = searchInput.value.trim().toLowerCase();
+    var count = 0;
+    resultCards.forEach(function(card){
+      var text = (card.dataset.keywords + ' ' + card.textContent).toLowerCase();
+      var ok = !q || text.indexOf(q) !== -1;
+      card.style.display = ok ? '' : 'none';
+      if(ok) count++;
+    });
+    searchFeedback.textContent = q
+      ? (count ? '找到 ' + count + ' 部与「' + searchInput.value.trim() + '」相关的作品' : '没有匹配的作品，换个关键词试试')
+      : '';
+  }
+  searchInput.addEventListener('input', doSearch);
+  document.getElementById('searchClear').addEventListener('click', function(){
+    searchInput.value = '';
+    doSearch();
+    searchInput.focus();
+  });
+
+  /* 评论展开 */
+  document.addEventListener('click', function(e){
+    var more = e.target.closest('.more');
+    if(!more) return;
+    var target = document.getElementById(more.dataset.comment);
+    if(!target) return;
+    var hidden = target.hasAttribute('hidden');
+    if(hidden){ target.removeAttribute('hidden'); more.textContent = '收起'; }
+    else { target.setAttribute('hidden',''); more.textContent = '展开更多'; }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Enter' || e.key === ' '){
+      var more = e.target.closest && e.target.closest('.more');
+      if(more){ e.preventDefault(); more.click(); }
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    mask.classList.add('show');
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('页面链接已复制，可分享给同好'); },
+        function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      toast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 反馈弹窗 */
+  document.getElementById('reportBtn').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('问题反馈', '如果遇到番剧无法播放、画面卡顿或信息有误，请通过页面底部渠道提交具体作品名与发生时间，我们会尽快核查处理。');
+  });
+
+  /* 关于我们 */
+  document.getElementById('authorBtn').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('关于 acfuns在线观看', 'acfuns在线观看 是一个以二次元番剧在线观看为核心的内容站点，持续整理季度新番、剧场版与原创短篇，努力把高清、流畅、少打扰的观看体验带给每一位追番用户。');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮随滚动 */
+  var sections = ['top','hot','guide','library','voice','faq'];
+  var navLinks = navMenu.querySelectorAll('a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var current = 'top';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.acfuns.example/#website",
+      "url":"https://www.acfuns.example/",
+      "name":"acfuns在线观看",
+      "description":"acfuns在线观看提供二次元番剧、剧场版与原创短篇动画的高清在线观看服务。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.acfuns.example/#library?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.acfuns.example/#org",
+      "name":"acfuns在线观看",
+      "url":"https://www.acfuns.example/",
+      "description":"专注番剧在线观看体验的二次元内容站点。"
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://www.acfuns.example/#faq",
+      "mainEntity":[
+        {"@type":"Question","name":"为什么有的番剧更新比官网晚半小时？","acceptedAnswer":{"@type":"Answer","text":"新番在线观看资源需要经过清晰度转码与字幕核对，通常在片源发布后半小时内完成上线。"}},
+        {"@type":"Question","name":"收藏和观看记录会丢失吗？","acceptedAnswer":{"@type":"Answer","text":"登录状态下收藏与观看进度会跟随账号同步，换设备后重新登录即可续播。"}},
+        {"@type":"Question","name":"播放卡顿时如何快速调整？","acceptedAnswer":{"@type":"Answer","text":"可在播放器内切换到720P清晰度，并关闭弹幕显示以减轻渲染压力。"}},
+        {"@type":"Question","name":"如何分享某部番剧的观看页面？","acceptedAnswer":{"@type":"Answer","text":"作品详情页与资源卡片提供分享入口，点击后可复制包含作品名与观看地址的链接。"}},
+        {"@type":"Question","name":"acfuns在线观看支持哪些设备？","acceptedAnswer":{"@type":"Answer","text":"页面按移动端优先设计，手机、平板与桌面浏览器均可使用，播放区域自适应竖屏与横屏。"}}
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
